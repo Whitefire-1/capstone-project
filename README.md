@@ -68,9 +68,6 @@ kubectl apply -f k8s/
 
 
 
-## Demo Link
-- https://drive.google.com/file/d/1qyHo-RV9EUSUsvw63_M_kjHHTdJT78oZ/view?usp=sharing
-
 ## Documentation
 - [Architecture](docs/architecture.md)
 - [Runbook](docs/runbook.md)
